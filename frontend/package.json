@@ -1,0 +1,9 @@
+{
+  "name": "pc-insight-ai-web",
+  "version": "0.2.5",
+  "private": true,
+  "type": "module",
+  "scripts": {"build":"tsc --noEmit && vite build"},
+  "dependencies": {"react": "^19.1.0", "react-dom":"^19.1.0", "lucide-react":"^0.552.0"},
+  "devDependencies": {"@types/react":"^19", "@types/react-dom":"^19", "typescript":"^5.9", "vite":"^7.1.0", "vite-plugin-singlefile":"^2.3.0"}
+}

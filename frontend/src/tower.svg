@@ -1,0 +1,102 @@
+<svg viewBox="0 0 412 274" width="100%" height="100%" role="img" aria-label="메인 저장장치가 장착된 데스크톱과 분리한 그래픽카드의 조립도" stroke="var(--ink2)" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" fill="var(--paper)">
+ <defs>
+ <pattern id="pi-punched" width="3.6" height="3.6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".83" fill="var(--ink2)" stroke="none"></circle></pattern>
+ <pattern id="pi-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><path d="M0 0v3" stroke="var(--ink2)" stroke-width=".75"></path></pattern>
+ <g id="pi-bolt" stroke-width=".7"><circle r="1.7" fill="var(--paper)"></circle><path d="M-.8 0H.8M0-.8V.8"></path></g>
+ <g id="pi-impeller">
+ <circle r="24" fill="var(--paper)"></circle><circle r="21.4" fill="var(--ink2)" stroke-width=".7"></circle>
+ <path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(0)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(32.72727272727273)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(65.45454545454545)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(98.18181818181819)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(130.9090909090909)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(163.63636363636363)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(196.36363636363637)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(229.0909090909091)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(261.8181818181818)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(294.54545454545456)" fill="var(--plastic)" stroke-width=".55"></path><path d="M1-5C-1-11-6-15-11-16Q-7-20 .5-20Q6-17 5-5Z" transform="rotate(327.27272727272725)" fill="var(--plastic)" stroke-width=".55"></path>
+ <circle r="7.2" fill="var(--ink2)"></circle><circle r="5.6" fill="var(--paper)" stroke-width=".8"></circle><circle r="4.5" fill="none" stroke-width=".5"></circle>
+ </g>
+ </defs>
+ <path d="m69 205 159 48 112-42-159-42Z" fill="url(#pi-hatch)" opacity=".16" stroke="none"></path>
+ <path d="M99 197v9l12 4 9-3v-9m104 39v8l15 4 12-5v-9m47-23v8l15-6v-8" fill="var(--ink2)"></path>
+ <g transform="matrix(1 .28 0 1 92 45)">
+ <path d="M0 0h152v157H0z" fill="var(--metal)" stroke-width="1.65"></path>
+ <path d="M5 7h141v143H5z" fill="var(--paper)"></path>
+ <path d="M6 8h139v6H6zM6 126h139v21H6z" fill="url(#pi-hatch)"></path>
+ <path d="M7 8l11 7v101l-11 7zM144 8l-9 7v98l9 8z" fill="var(--plastic)"></path>
+ <path d="M9 24v32m3-32v32M9 82v30m3-30v30M139 26v67" stroke="var(--ink2)" stroke-width="1.8"></path>
+ <g transform="translate(7 1)"><g class="piece" data-piece="board">
+ <path d="M12 13h114v98H12z" fill="var(--plastic)"></path>
+ <path d="M15 38h25v-5h10v-7h13v-9m-18 36v21l8 7h32l8-8h18v-9h12m-70 1v5l5 5h19l6-6h12v-6h16m-67 4 10 11h27l7-7h9v-4h17m-98 8h22l7 7h4m-32-5h20l8 8m39 3h9l5-5h11m-22 8h9l5-5h20" stroke-width=".6" fill="none"></path>
+ <rect x="15" y="45" width="12" height="5" fill="var(--paper)"></rect><rect x="33" y="46" width="6" height="4" fill="var(--metal)"></rect><rect x="15" y="52" width="12" height="5" fill="var(--paper)"></rect><rect x="33" y="53" width="6" height="4" fill="var(--metal)"></rect><rect x="15" y="59" width="12" height="5" fill="var(--paper)"></rect><rect x="33" y="60" width="6" height="4" fill="var(--metal)"></rect><rect x="15" y="66" width="12" height="5" fill="var(--paper)"></rect><rect x="33" y="67" width="6" height="4" fill="var(--metal)"></rect>
+ <rect x="52" y="16" width="28" height="9" fill="var(--metal)"></rect><path stroke-width=".68" d="M54 17v7M56.35 17v7M58.7 17v7M61.05 17v7M63.4 17v7M65.75 17v7M68.1 17v7M70.45 17v7M72.8 17v7M75.15 17v7M77.5 17v7"></path>
+ <rect x="40" y="21" width="8" height="18" fill="var(--paper)"></rect>
+ <path d="M21 88h85v5H21zM21 100h65v4H21z" fill="var(--ink2)"></path><path d="M24 90h79m-79 12h57" stroke="var(--paper)" stroke-width=".8"></path>
+ <path d="M104 88h18v16h-18z" fill="var(--metal)"></path><path stroke-width=".68" d="M106 90v12M109 90v12M112 90v12M115 90v12M118 90v12"></path>
+ <circle cx="96" cy="98" r="6.2"></circle><circle cx="96" cy="98" r="4.6"></circle>
+ <rect x="15" y="106" width="8" height="2" fill="var(--ink2)"></rect><rect x="27" y="106" width="8" height="2" fill="var(--ink2)"></rect><rect x="39" y="106" width="8" height="2" fill="var(--ink2)"></rect><rect x="51" y="106" width="8" height="2" fill="var(--ink2)"></rect><rect x="63" y="106" width="8" height="2" fill="var(--ink2)"></rect><rect x="75" y="106" width="8" height="2" fill="var(--ink2)"></rect><rect x="87" y="106" width="8" height="2" fill="var(--ink2)"></rect><rect x="99" y="106" width="8" height="2" fill="var(--ink2)"></rect>
+ <use href="#pi-bolt" x="16" y="16"></use><use href="#pi-bolt" x="122" y="17"></use><use href="#pi-bolt" x="121" y="107"></use></g></g>
+ <g transform="translate(33 33)"><use href="#pi-impeller" transform="translate(0 0) scale(0.7083333333333334)"></use><path d="M-13-13l26 26m0-26-26 26" fill="none" stroke-width=".68"></path></g>
+ <g data-piece="ram" class="piece">
+ <g transform="translate(97 25)"><path d="M0 3 5 0l3 1v48l-5 3-3-1z" fill="var(--plastic)"></path><path d="M0 3h3v49H0z" fill="var(--ink2)"></path><path d="M4 7h3v37H4z" fill="var(--ink2)"></path><path d="M1 2l5-2m-5 11v29" stroke="var(--paper)" stroke-width=".9"></path></g><g transform="translate(107 25)"><path d="M0 3 5 0l3 1v48l-5 3-3-1z" fill="var(--plastic)"></path><path d="M0 3h3v49H0z" fill="var(--ink2)"></path><path d="M4 7h3v37H4z" fill="var(--ink2)"></path><path d="M1 2l5-2m-5 11v29" stroke="var(--paper)" stroke-width=".9"></path></g>
+ </g>
+ <g fill="var(--paper)" stroke-width="1">
+ <circle cx="54" cy="71" r="2.5"></circle><circle cx="62" cy="71" r="2.5"></circle><circle cx="70" cy="71" r="2.5"></circle><circle cx="78" cy="71" r="2.5"></circle>
+ <path d="M125 29c15 12 14 28 8 44s-1 37 5 40m-9-89c17 20 16 34 8 56-4 12 0 18 3 22" fill="none" stroke-width="2.2"></path>
+ <path d="M119 36h9v26h-9z" fill="var(--metal)"></path><path stroke-width=".68" d="M121 37v24M123.5 37v24M126 37v24"></path>
+ </g>
+ <g class="piece" data-piece="cpu">
+ <path d="M55 33l11-8h27v33l-9 8H55z" fill="var(--metal)"></path>
+ <path d="M56 33h28v33" fill="none" stroke-width=".9"></path><path d="M57.6 31.77h28v33" fill="none" stroke-width=".9"></path><path d="M59.2 30.54h28v33" fill="none" stroke-width=".9"></path><path d="M60.8 29.31h28v33" fill="none" stroke-width=".9"></path><path d="M62.4 28.08h28v33" fill="none" stroke-width=".9"></path><path d="M64 26.85h28v33" fill="none" stroke-width=".9"></path>
+ <path d="M50 33h34v34H50z" fill="var(--plastic)"></path>
+ <use href="#pi-impeller" transform="translate(67 50) scale(0.6791666666666667)"></use>
+ </g>
+ <g data-piece="ssd" class="piece" transform="translate(37 75)" stroke-width=".85">
+  <title>메인 저장장치</title>
+  <path d="M0 1h55v12H0Z" fill="var(--ink2)"></path>
+  <path d="M1 0h53v11H1V7a1.5 1.5 0 0 0 0-3Z" fill="var(--metal)"></path>
+  <path d="M6 1.75h9v7.5H6zM17 1.75h9v7.5h-9zM28 1.75h9v7.5h-9zM41 2h6v7h-6z" fill="var(--ink2)" stroke="none"></path>
+  <path d="M8 3h5m6 0h5m6 0h5m8 0h2" stroke="var(--plastic)" stroke-width=".75"></path>
+  <path d="M49 1v5m1.5-5v5M52 1v5m-3 2v2m1.5-2v2M52 8v2" stroke="var(--paper)"></path>
+  <path d="M54 -1h2v13h-2Z" fill="var(--plastic)"></path>
+  <use href="#pi-bolt" x="1" y="5.5"></use>
+ </g>
+ <g data-piece="psu" class="piece">
+ <path d="M7 123l11-9h116l10 8v26H7z" fill="var(--plastic)"></path>
+ <path d="M7 123h137v25H7z" fill="var(--paper)"></path>
+ <path d="M11 126h96v19H11z" fill="var(--metal)"></path>
+ <rect stroke="none" x="13" y="127" width="50" height="17" fill="url(#pi-punched)"></rect>
+ <path d="M68 129h33v12H68z" fill="var(--paper)" stroke-width=".6"></path>
+ <path d="M71 132h15m-15 2h16m-16 2h11m-11 2h9" stroke-width=".68"></path>
+ <path stroke-width=".68" d="M91 131v8M92.28 131v8M93.56 131v8M94.84 131v8M96.12 131v8M97.4 131v8M98.68 131v8"></path><path stroke-width=".68" d="M116 128v15M118.3 128v15M120.6 128v15M122.9 128v15M125.2 128v15M127.5 128v15M129.8 128v15M132.1 128v15M134.4 128v15M136.7 128v15"></path>
+ </g>
+ <path d="M2 4h147v150H2Z" fill="none" stroke-width=".6"></path>
+ <use href="#pi-bolt" x="7" y="4"></use><use href="#pi-bolt" x="7" y="153"></use><use href="#pi-bolt" x="145" y="4"></use><use href="#pi-bolt" x="145" y="153"></use>
+ </g>
+ <g transform="matrix(1 -.425 0 1 244 87.56)">
+ <path d="M0 0h80v157H0z" fill="var(--plastic)" stroke-width="1.6"></path>
+ <path d="M5 0h75v157H5z" fill="var(--paper)"></path>
+ <rect x="11" y="7" width="63" height="139" rx="1.5" stroke-width=".8" fill="var(--plastic)"></rect>
+ <circle cx="42.5" cy="40" r="28.3" fill="none" opacity=".4" stroke-width=".75"></circle><circle cx="42.5" cy="40" r="8" fill="var(--metal)" stroke="none"></circle><circle cx="42.5" cy="111" r="28.3" fill="none" opacity=".4" stroke-width=".75"></circle><circle cx="42.5" cy="111" r="8" fill="var(--metal)" stroke="none"></circle>
+ <rect stroke="none" x="12" y="8" width="61" height="137" fill="url(#pi-punched)"></rect>
+ <path d="M37 151h13" stroke-width="2.6"></path>
+ </g>
+ <g transform="matrix(1 .28 1 -.425 92 45)">
+ <path d="M0 0h152v80H0z" fill="var(--paper)" stroke-width="1.55"></path>
+ <rect x="8" y="8" width="119" height="64" rx="3" fill="var(--plastic)"></rect>
+ <rect stroke="none" x="10" y="10" width="115" height="60" fill="url(#pi-punched)"></rect>
+ <path d="M132 0v80m2-80v80" stroke-width=".8"></path>
+ <circle cx="143" cy="14" r="4.6" fill="var(--metal)"></circle><circle cx="143" cy="14" r="3.2" fill="var(--paper)" stroke-width=".65"></circle>
+ <path d="M141 26h4v8h-4zm0 13h4v8h-4z" fill="var(--ink2)"></path><circle cx="143" cy="55" r="1.4"></circle><circle cx="143" cy="61" r="1.4"></circle>
+ </g>
+ <path d="M149 141l-55 26M206 157l-59 25" fill="none" stroke-dasharray="3 3" stroke="var(--hot)" stroke-width="1.4"></path>
+ <g class="piece is-hit" data-piece="gpu" transform="matrix(1 .28 0 1 17 171)">
+ <path d="M0 0l18-13h132l-18 13Z" fill="var(--plastic)"></path>
+ <path d="M-3 0l20-15h6v56l-17 13h-8z" fill="var(--metal)"></path>
+ <path d="M12-4l7-6v25l-7 5zM12 25l7-5v15l-7 5z" stroke-width=".7"></path>
+ <path d="M10 2l17-14h126L135 2Z" fill="var(--plastic)"></path>
+ <path d="M12 1l9-7h121l-9 7z" fill="var(--ink2)"></path>
+ <path d="M16-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M19.48-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M22.96-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M26.439999999999998-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M29.92-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M33.4-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M36.879999999999995-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M40.36-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M43.84-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M47.32-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M50.8-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M54.28-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M57.76-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M61.24-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M64.72-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M68.2-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M71.68-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M75.16-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M78.64-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M82.12-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M85.6-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M89.08-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M92.56-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M96.04-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M99.52-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M103-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M106.48-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M109.96-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M113.44-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M116.92-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M120.4-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M123.88-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M127.36-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path><path d="M130.84-.5l6-4.5" stroke="var(--paper)" stroke-width=".7"></path>
+ <path d="M134 1l19-13v50l-19 15Z" fill="var(--plastic)"></path>
+ <path d="M137 3l13-9" stroke-width="2"></path><path d="M137 7.7l13-9" stroke-width="2"></path><path d="M137 12.4l13-9" stroke-width="2"></path><path d="M137 17.1l13-9" stroke-width="2"></path><path d="M137 21.8l13-9" stroke-width="2"></path><path d="M137 26.5l13-9" stroke-width="2"></path><path d="M137 31.200000000000003l13-9" stroke-width="2"></path><path d="M137 35.9l13-9" stroke-width="2"></path><path d="M137 40.6l13-9" stroke-width="2"></path>
+ <path d="M8 1h126v52H8z" fill="var(--paper)" stroke-width="1.6"></path>
+ <path d="M8 1h31L11 29H8zM134 53H98l36-33Z" fill="var(--metal)"></path>
+ <path d="M63 3h13l-4 47H59z" fill="var(--plastic)" stroke-width=".75"></path>
+ <use href="#pi-impeller" transform="translate(39 27) scale(1.0083333333333333)"></use><use href="#pi-impeller" transform="translate(99 27) scale(1.0083333333333333)"></use>
+ <use href="#pi-bolt" x="12" y="5"></use><use href="#pi-bolt" x="130" y="5"></use><use href="#pi-bolt" x="12" y="48"></use><use href="#pi-bolt" x="130" y="48"></use>
+ <path d="M1 4v42m3-43v42M0 6l-7 5v5l7-4M8 51l-9 5h-7" fill="none"></path>
+ </g>
+ 
+ </svg>
